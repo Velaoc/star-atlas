@@ -7,7 +7,7 @@
 # shipping an app; editing them here by hand works too.
 shared:
   # Display name used in page titles, meta tags, and mail.
-  application_name: "Application"
+  application_name: "Star Atlas"
 
   # Absolute URL or asset path for the product logo. Blank renders a
   # plain wordmark instead.
@@ -15,11 +15,11 @@ shared:
 
   # Seed color the Material Design 3 token generator will derive light
   # and dark palettes from.
-  brand_seed_color: "#6750A4"
+  brand_seed_color: "#0D47A1"
 
   # Fallbacks for pages that do not set their own title/description.
-  default_page_title: "Welcome"
-  default_page_description: "A production-ready Rails application."
+  default_page_title: "Star Atlas"
+  default_page_description: "Hand-drawn star maps as instant downloads."
 
   # Absolute URL of the default Open Graph / social sharing image.
   # Blank omits the og:image tag.
@@ -55,5 +55,11 @@ shared:
   storefront_commerce_legal_reviewed: false
 
   # Exact lowercase HTTPS hosts permitted for browser-rendered external
-  # product images. Empty (the safe default) requires Active Storage uploads.
+  # product images. Empty means no external image hosts are allowed;
+  # products must use attached uploads instead.
   storefront_external_image_hosts: []
+
+  # Hosted preview flag (SPEC M10.3): true on the disposable demo deck,
+  # false in a real deployment. Demo seeds and the local checkout
+  # simulator are gated on it.
+  preview: false
