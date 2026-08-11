@@ -37,7 +37,7 @@ class FoundationConfigurationTest < ActiveSupport::TestCase
     foundation = Rails.configuration.x.foundation
 
     assert_equal "Star Atlas", foundation[:application_name]
-    assert_equal "#0D47A1", foundation[:brand_seed_color]
+    assert_equal "#6750A4", foundation[:brand_seed_color]
     assert_match(/\A#\h{6}\z/, foundation[:brand_seed_color])
     assert_equal true, foundation[:storefront_enabled]
     assert_equal "digital", foundation[:storefront_fulfillment_mode]
