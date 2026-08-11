@@ -15,7 +15,7 @@ shared:
 
   # Seed color the Material Design 3 token generator will derive light
   # and dark palettes from.
-  brand_seed_color: "#0D47A1"
+  brand_seed_color: "#6750A4"
 
   # Fallbacks for pages that do not set their own title/description.
   default_page_title: "Star Atlas"
