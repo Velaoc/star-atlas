@@ -11,19 +11,19 @@ module Foundation
   module DemoSeeds
     PRODUCTS = [
       {
-        slug: "starter-license", sku: "DEMO-STARTER", name: "Starter license",
-        description: "Demo catalog row: a single-seat license for the example product.",
-        price_cents: 2_900, position: 0, inventory_quantity: 100
+        slug: "orions-belt-star-map", sku: "STAR-ORION", name: "Orion's Belt Star Map",
+        description: "A hand-drawn chart of Orion and the winter sky around it, inked on deep blue paper and delivered as a print-ready PDF.",
+        price_cents: 800, position: 0, inventory_quantity: 250
       },
       {
-        slug: "team-license", sku: "DEMO-TEAM", name: "Team license",
-        description: "Demo catalog row: a five-seat license for the example product.",
-        price_cents: 9_900, position: 1, inventory_quantity: 50
+        slug: "north-circumpolar-map", sku: "STAR-CIRCUMPOLAR", name: "North Circumpolar Map",
+        description: "Polaris and the never-setting stars of the far north — Cassiopeia, Draco, Ursa Major — in one folded chart.",
+        price_cents: 600, position: 1, inventory_quantity: 200
       },
       {
-        slug: "reference-guide", sku: "DEMO-GUIDE", name: "Reference guide",
-        description: "Demo catalog row: a downloadable guide delivered after checkout.",
-        price_cents: 1_500, position: 2, inventory_quantity: 250
+        slug: "summer-triangle-map", sku: "STAR-TRIANGLE", name: "The Summer Triangle",
+        description: "Vega, Deneb, and Altair traced in ink, with the Milky Way's band drawn faintly behind the constellation lines.",
+        price_cents: 1000, position: 2, inventory_quantity: 150
       }
     ].freeze
 
@@ -58,7 +58,7 @@ module Foundation
       PRODUCTS.each do |attributes|
         product = Foundation::Storefront::Product.find_or_initialize_by(slug: attributes[:slug])
         created += 1 if product.new_record?
-        product.update!(**attributes, currency: "USD", active: true)
+        product.update!(attributes)
       end
 
       created
